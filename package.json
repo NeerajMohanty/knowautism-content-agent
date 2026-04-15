@@ -1,0 +1,15 @@
+{
+  "name": "knowautism-content-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-agent content monitor for KnowAutism.ca — scrapes official government sources, detects changes via Claude API, and reports via GitHub issues.",
+  "scripts": {
+    "start": "node index.mjs",
+    "dry-run": "node index.mjs --dry-run",
+    "force": "node index.mjs --force"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}

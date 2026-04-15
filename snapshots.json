@@ -1,0 +1,62 @@
+{
+  "oap-core-clinical": {
+    "hash": "564d659849e51ec0c61947cf0ec042556abd7b19a42baddc81c1228488266bd0",
+    "lastChecked": "2026-04-15T02:03:35.983Z",
+    "url": "https://www.ontario.ca/page/ontario-autism-program-core-clinical-services",
+    "charCount": 7352
+  },
+  "urgent-response": {
+    "hash": "df8d1ab2eec4b9d65f2982480a67b87725cd2ee1f7416da177ca8391cca86d32",
+    "lastChecked": "2026-04-15T02:03:38.070Z",
+    "url": "https://www.ontario.ca/page/ontario-autism-program-urgent-response-services",
+    "charCount": 7630
+  },
+  "foundational-family-services": {
+    "hash": "5e53202954198ab8302f8ddb3239d6094308b9dfe01c4c7608057f4bd49795be",
+    "lastChecked": "2026-04-15T02:03:40.159Z",
+    "url": "https://www.ontario.ca/page/ontario-autism-program-foundational-family-services",
+    "charCount": 7490
+  },
+  "caregiver-mediated-early-years": {
+    "hash": "ccdf1a865ded75ca394d41bfc1201b77a3c72253459e8da0bfb16b6b336689fd",
+    "lastChecked": "2026-04-15T02:03:42.309Z",
+    "url": "https://www.ontario.ca/page/ontario-autism-program-caregiver-mediated-early-years-programs",
+    "charCount": 8012
+  },
+  "entry-to-school": {
+    "hash": "ef56d0bbc795db0de53dc8f8a499d97e7f357f701a4ea6e686d20f44167c6e52",
+    "lastChecked": "2026-04-15T02:03:44.457Z",
+    "url": "https://www.ontario.ca/page/ontario-autism-program-entry-school-program",
+    "charCount": 8012
+  },
+  "ssah": {
+    "hash": "9dc0bcb84e5cb8dadebfb740bb53a0990e558279e5c67909a4b059d205bd72a5",
+    "lastChecked": "2026-04-15T02:03:46.567Z",
+    "url": "https://www.ontario.ca/page/special-services-home",
+    "charCount": 8012
+  },
+  "dtc": {
+    "hash": "eeda80d087a82ef5758cbe5550bf0f55c62761e90db75017e26ae840b97809f4",
+    "lastChecked": "2026-04-15T02:03:54.569Z",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html",
+    "charCount": 1167
+  },
+  "acsd": {
+    "hash": "daf3035d8862591787ede5b60f48d2ec2c55d5754e7ebef34d10b9cf63cb75c4",
+    "lastChecked": "2026-04-15T02:03:56.780Z",
+    "url": "https://www.ontario.ca/page/assistance-children-severe-disabilities-program",
+    "charCount": 5986
+  },
+  "school-iep": {
+    "hash": "508e95584948d01ff83f1c66c9d1fc06138a3e52b57821b71ca574b04ae9b8a5",
+    "lastChecked": "2026-04-15T02:03:59.609Z",
+    "url": "https://www.ontario.ca/document/special-education-ontario-policy-and-resource-guide-kindergarten-grade-12",
+    "charCount": 932
+  },
+  "adp": {
+    "hash": "7c9902da362f1a3ed156720fc8f3e0b3c87b2aceba3f84ab0e540a29a140bfb1",
+    "lastChecked": "2026-04-15T02:04:01.692Z",
+    "url": "https://www.ontario.ca/page/assistive-devices-program",
+    "charCount": 5653
+  }
+}
